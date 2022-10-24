@@ -1,15 +1,26 @@
 # WCAG-Audit
 
 ## Lighthouse audit
+De toegankelijkheids test is gedaan op de Nederlandse website [nos.nl](https://nos.nl/).
+
 ### Score
 ![image](https://user-images.githubusercontent.com/112855878/197507174-d687f1b8-91ac-4382-b5be-d43be1d8ee67.png)
 
 ### Lighthouse rapport
+Volgens Lighthouse is [nos.nl](https://nos.nl/) geslaagd voor de volgende audits:
 
+![image](https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png)
+![image](https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png)
+
+Hieronder verdere uitleg van een aantal audits:
+* Benaming van knoppen zijn duidelijk, dit wilt zeggen class namen.
+* Foto's hebben een `alt = "beschrijving foto"` attribuut wat belangrijk is voor screen readers en als back up wanneer de foto niet bereikbaar is voor de website
+*
 
 ### Problemen
 "Achtergrond- en voorgrondkleuren hebben geen voldoende contrastverhouding."
 
+![image](https://user-images.githubusercontent.com/112855878/197510932-642499d0-3c42-40b4-8b07-b43c79d5d39f.png)
 ![image](https://user-images.githubusercontent.com/112855878/197505160-1cf4d441-bd85-47f6-adb5-dd82fdbfe30a.png)
 
 je zou dit probleem kunnen oplossen door een fellere kleur te gebruiken voor de font, ipv `color: rgb(136, 136, 136);` kan je `color: rgb(230, 30, 20);` gebruiken (rood).
