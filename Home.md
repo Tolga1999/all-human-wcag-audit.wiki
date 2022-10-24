@@ -9,8 +9,8 @@ De toegankelijkheids test is gedaan op de Nederlandse website [nos.nl](https://n
 ### Lighthouse rapport
 Volgens Lighthouse is [nos.nl](https://nos.nl/) geslaagd voor de volgende audits:
 
-<img src="https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png" width="60%">
-<img src="https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png" width="60%">
+<img src="https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png" width="70%">
+<img src="https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png" width="70%">
 
 Hieronder verdere uitleg van een aantal audits:
 * Benaming van knoppen zijn duidelijk, dit wilt zeggen class namen.
