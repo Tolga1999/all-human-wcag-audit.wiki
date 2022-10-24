@@ -2,7 +2,7 @@
 
 ## Lighthouse audit
 ### Score
-![image](https://user-images.githubusercontent.com/112855878/197502798-dc3e662f-9ea3-41b7-834d-4e6f82372c40.png)
+![image](https://user-images.githubusercontent.com/112855878/197507174-d687f1b8-91ac-4382-b5be-d43be1d8ee67.png)
 
 ### Lighthouse rapport
 
