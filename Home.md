@@ -9,13 +9,14 @@ De toegankelijkheids test is gedaan op de Nederlandse website [nos.nl](https://n
 ### Lighthouse rapport
 Volgens Lighthouse is [nos.nl](https://nos.nl/) geslaagd voor de volgende audits:
 
-![image](https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png)
-![image](https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png)
+<img src="https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png" width="50%">
 
 Hieronder verdere uitleg van een aantal audits:
 * Benaming van knoppen zijn duidelijk, dit wilt zeggen class namen.
 * Foto's hebben een `alt = "beschrijving foto"` attribuut wat belangrijk is voor screen readers en als back up wanneer de foto niet bereikbaar is voor de website
-*
+* Pagina heeft een `<titel>` element, dit is semantisch gecodeerd (goed voor screenreaders).
+* Links hebben toegankelijke namen, namen zijn leesbaar voor screenreaders en links kunnen programmatische focus krijgen.
 
 ### Problemen
 "Achtergrond- en voorgrondkleuren hebben geen voldoende contrastverhouding."
