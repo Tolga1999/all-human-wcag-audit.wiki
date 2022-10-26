@@ -26,3 +26,13 @@ Hieronder verdere uitleg van een aantal audits:
 
 je zou dit probleem kunnen oplossen door een fellere kleur te gebruiken voor de font, ipv `color: rgb(136, 136, 136);` kan je `color: rgb(230, 30, 20);` gebruiken (rood).
 ## Handmatige test
+### Handmatige tests
+![image](https://user-images.githubusercontent.com/112855878/197985782-020b06d8-f150-4910-9fbe-85ae7388c17d.png)
+
+### Keyboard test
+
+### Screenreader test
+
+### Interactive elements test
+
+### Headings and landmarks test
