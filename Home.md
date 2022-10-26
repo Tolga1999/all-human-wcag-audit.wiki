@@ -49,8 +49,11 @@ _Je kan klikken door de carrousel heen maar niet specifiek een filmpje selectere
 
 <img src="https://user-images.githubusercontent.com/112855878/197990758-d0c9ea23-172b-48d1-99b6-77fdbd00ab2e.png" width="75%">
 
-### Screenreader test
+### Screenreader en interactive elements test
+Nos.nl heeft custom controls en elementen interactief gemaakt voor screen readers (zoals buttons en links), verder kan je op een juiste manier door de pagina navigeren.
 
-### Interactive elements test
+Problemen:
+Images hebben geen alt tekst (dit kan komen omdat de foto's misschien als presentatie worden getoond), items zoals tijd van videos worden niet op een juiste manier gesproken en voor mijn gevoel duurt het lang voordat je door de hele pagina kan navigeren.
 
 ### Headings and landmarks test
+Nos.nl heeft op een juiste manier gebruik gemaakt van H1-H6, je hoort de screenreaders niet zeggen op welke heading je zit (wat ikzelf wel handig vindt).
