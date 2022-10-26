@@ -4,7 +4,7 @@
 De toegankelijkheids test is gedaan op de Nederlandse website [nos.nl](https://nos.nl/).
 
 ### Score
-![image](https://user-images.githubusercontent.com/112855878/197507174-d687f1b8-91ac-4382-b5be-d43be1d8ee67.png)
+<img src="https://user-images.githubusercontent.com/112855878/197507174-d687f1b8-91ac-4382-b5be-d43be1d8ee67.png" width="50%">
 
 ### Lighthouse rapport
 Volgens Lighthouse is [nos.nl](https://nos.nl/) geslaagd voor de volgende audits:
