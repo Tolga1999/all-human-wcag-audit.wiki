@@ -41,6 +41,9 @@ Nos.nl heeft heel leuk extra buttons om bijvoorbeeld direct te gaan naar het men
 <img src="https://user-images.githubusercontent.com/112855878/197991944-081f522d-b56d-4760-be48-b0e4a01df296.png" width="50%">
 <img src="https://user-images.githubusercontent.com/112855878/197992088-f62c35bf-5538-4bcb-ba35-1cd9842b74ac.png" width="50%">
 
+Samenvatting:
+Je kan op een juiste manier door nos.nl tabben, je loopt nergens vast en je hebt shortcuts zoals hiervoor aangegeven.
+
 Problemen:
 _Je kan klikken door de carrousel heen maar niet specifiek een filmpje selecteren met tab (dit probleem is alleen te vinden bij "Kijken"_
 
