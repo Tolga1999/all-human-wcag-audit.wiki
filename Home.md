@@ -21,8 +21,8 @@ Hieronder verdere uitleg van een aantal audits:
 ### Problemen
 "Achtergrond- en voorgrondkleuren hebben geen voldoende contrastverhouding."
 
-![image](https://user-images.githubusercontent.com/112855878/197510932-642499d0-3c42-40b4-8b07-b43c79d5d39f.png)
-![image](https://user-images.githubusercontent.com/112855878/197505160-1cf4d441-bd85-47f6-adb5-dd82fdbfe30a.png)
+<img src="https://user-images.githubusercontent.com/112855878/197510932-642499d0-3c42-40b4-8b07-b43c79d5d39f.png" width="80%">
+<img src="https://user-images.githubusercontent.com/112855878/197505160-1cf4d441-bd85-47f6-adb5-dd82fdbfe30a.png" width="80%">
 
 je zou dit probleem kunnen oplossen door een fellere kleur te gebruiken voor de font, ipv `color: rgb(136, 136, 136);` kan je `color: rgb(230, 30, 20);` gebruiken (rood).
 ## Handmatige test
@@ -30,6 +30,19 @@ je zou dit probleem kunnen oplossen door een fellere kleur te gebruiken voor de 
 ![image](https://user-images.githubusercontent.com/112855878/197985782-020b06d8-f150-4910-9fbe-85ae7388c17d.png)
 
 ### Keyboard test
+Voor alle links en buttons heeft nos.nl een focus indicator `outline: kleur solid px`
+
+<img src="https://user-images.githubusercontent.com/112855878/197988947-1909fe62-bba0-4440-a080-716da53d210e.png" width="100%">
+
+Nos.nl heeft heel leuk extra buttons om bijvoorbeeld direct te gaan naar het menu, inhoud of om carrousels te skippen.
+
+<img src="https://user-images.githubusercontent.com/112855878/197991913-75c2e53a-b7ae-4608-a845-69a27035f618.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/197991944-081f522d-b56d-4760-be48-b0e4a01df296.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/197992088-f62c35bf-5538-4bcb-ba35-1cd9842b74ac.png" width="50%">
+
+Problemen:
+_Je kan klikken door de carrousel heen maar niet specifiek een filmpje selecteren met tab (dit probleem is alleen te vinden bij "Kijken"_
+<img src="https://user-images.githubusercontent.com/112855878/197990758-d0c9ea23-172b-48d1-99b6-77fdbd00ab2e.png" width="50%">
 
 ### Screenreader test
 
