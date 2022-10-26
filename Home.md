@@ -43,7 +43,8 @@ Nos.nl heeft heel leuk extra buttons om bijvoorbeeld direct te gaan naar het men
 
 Problemen:
 _Je kan klikken door de carrousel heen maar niet specifiek een filmpje selecteren met tab (dit probleem is alleen te vinden bij "Kijken"_
-<img src="https://user-images.githubusercontent.com/112855878/197990758-d0c9ea23-172b-48d1-99b6-77fdbd00ab2e.png" width="50%">
+
+<img src="https://user-images.githubusercontent.com/112855878/197990758-d0c9ea23-172b-48d1-99b6-77fdbd00ab2e.png" width="75%">
 
 ### Screenreader test
 
