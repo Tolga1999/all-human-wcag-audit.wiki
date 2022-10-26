@@ -34,6 +34,7 @@ Voor alle links en buttons heeft nos.nl een focus indicator `outline: kleur soli
 
 <img src="https://user-images.githubusercontent.com/112855878/197988947-1909fe62-bba0-4440-a080-716da53d210e.png" width="100%">
 
+
 Nos.nl heeft heel leuk extra buttons om bijvoorbeeld direct te gaan naar het menu, inhoud of om carrousels te skippen.
 
 <img src="https://user-images.githubusercontent.com/112855878/197991913-75c2e53a-b7ae-4608-a845-69a27035f618.png" width="50%">
