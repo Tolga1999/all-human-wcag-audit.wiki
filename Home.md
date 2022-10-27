@@ -68,5 +68,5 @@ Images hebben geen alt tekst (dit kan komen omdat de foto's misschien als presen
 ### 2.4 Headings and landmarks test
 Nos.nl heeft op een juiste manier gebruik gemaakt van H1-H6, je hoort de screenreaders niet zeggen op welke heading je zit (wat ikzelf wel handig vindt). Tot slot maakt nos.nl goed gebruik van `<header>`, `<main>`, `<footer>`, `<section>` en zelfs `<figure>` (foto met tekst). Nos.nl maakt goed gebruik van semantisch HTML.
 
-## Conclusie
+## 3. Conclusie
 Nos.nl heeft een hoge score gekregen van Lighthouse maar dat wilt niet zeggen dat de website perfect is, er zijn een aantal handmatige tests die tonen dat de website zelfs nog meer accessible gemaakt kan worden. Verder heeft nos.nl goed gebruik gemaakt van semantisch HTML, dit is te zien in de source code maar ook wanneer je het test met een screenreader. Je kan Nos.nl gemakkelijk navigeren met alleen de "tab" toets, je loopt nergens vast en je kan zelfs shortcuts nemen.
