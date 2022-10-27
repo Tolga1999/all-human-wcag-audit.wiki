@@ -47,9 +47,9 @@ Voor alle links en buttons heeft nos.nl een focus indicator `outline: kleur soli
 
 _Nos.nl heeft heel leuk extra buttons om bijvoorbeeld direct te gaan naar het menu, inhoud of om carrousels te skippen._
 
-<img src="https://user-images.githubusercontent.com/112855878/197991913-75c2e53a-b7ae-4608-a845-69a27035f618.png" width="50%">
-<img src="https://user-images.githubusercontent.com/112855878/197991944-081f522d-b56d-4760-be48-b0e4a01df296.png" width="50%">
-<img src="https://user-images.githubusercontent.com/112855878/197992088-f62c35bf-5538-4bcb-ba35-1cd9842b74ac.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/198234320-1e82a8b6-a187-4a8f-8a7d-193289bee289.png" width="30%">
+<img src="https://user-images.githubusercontent.com/112855878/198234411-870362a5-69c9-4116-8457-87c42431cb38.png" width="31%">
+<img src="https://user-images.githubusercontent.com/112855878/198234542-40c43898-2f58-46bc-ae2b-1280cbd9e78e.png" width="30%">
 
 Samenvatting:
 Je kan op een juiste manier door nos.nl tabben, je loopt nergens vast en je hebt shortcuts zoals hiervoor aangegeven. Verder zijn er geen offscreen content aanwezig dat de flow zou kunnen verbreken.
