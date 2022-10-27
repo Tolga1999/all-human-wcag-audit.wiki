@@ -43,7 +43,7 @@ Uit de "handmatige tests" heb ik een aantal zelf uitgevoerd zoals:
 ### 2.2 Keyboard test
 Voor alle links en buttons heeft nos.nl een focus indicator `outline: kleur solid px`.
 
-<img src="https://user-images.githubusercontent.com/112855878/197988947-1909fe62-bba0-4440-a080-716da53d210e.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/198234052-466627b7-017f-4b18-8131-de8d81bf316b.png" width="50%">
 
 _Nos.nl heeft heel leuk extra buttons om bijvoorbeeld direct te gaan naar het menu, inhoud of om carrousels te skippen._
 
