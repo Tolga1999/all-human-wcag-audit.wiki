@@ -11,8 +11,8 @@ Nos.nl heeft een score van 98% gekregen wat heel goed is, er was alleen 1 proble
 ### 1.2 Lighthouse rapport
 Volgens Lighthouse is [nos.nl](https://nos.nl/) geslaagd voor de volgende audits:
 
-<img src="https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png" width="60%">
-<img src="https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png" width="60%">
+<img src="https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png" width="50%">
 
 Hieronder verdere uitleg van een aantal audits:
 * Benaming van knoppen zijn duidelijk, dit wilt zeggen class namen.
@@ -24,8 +24,8 @@ Hieronder verdere uitleg van een aantal audits:
 Er was volgens Lighthouse alleen 1 probleem gevonden:
 "Achtergrond- en voorgrondkleuren hebben geen voldoende contrastverhouding."
 
-<img src="https://user-images.githubusercontent.com/112855878/197510932-642499d0-3c42-40b4-8b07-b43c79d5d39f.png" width="80%">
-<img src="https://user-images.githubusercontent.com/112855878/197505160-1cf4d441-bd85-47f6-adb5-dd82fdbfe30a.png" width="80%">
+<img src="https://user-images.githubusercontent.com/112855878/197510932-642499d0-3c42-40b4-8b07-b43c79d5d39f.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/197505160-1cf4d441-bd85-47f6-adb5-dd82fdbfe30a.png" width="50%">
 
 je zou dit probleem kunnen oplossen door een fellere kleur te gebruiken voor de font, ipv `color: rgb(136, 136, 136);` kan je `color: rgb(230, 30, 20);` gebruiken (rood).
 
