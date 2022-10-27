@@ -6,13 +6,13 @@ De toegankelijkheids test is gedaan op de Nederlandse website [nos.nl](https://n
 ### 1.1 Score
 Nos.nl heeft een score van 98% gekregen wat heel goed is, er was alleen 1 probleem dat ging over contrast en er moeten nog een aantal handmatige tests gedaan worden.
 
-<img src="https://user-images.githubusercontent.com/112855878/197507174-d687f1b8-91ac-4382-b5be-d43be1d8ee67.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/197507174-d687f1b8-91ac-4382-b5be-d43be1d8ee67.png" width="60%">
 
 ### 1.2 Lighthouse rapport
 Volgens Lighthouse is [nos.nl](https://nos.nl/) geslaagd voor de volgende audits:
 
-<img src="https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png" width="50%">
-<img src="https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png" width="50%">
+<img src="https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png" width="60%">
+<img src="https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png" width="60%">
 
 Hieronder verdere uitleg van een aantal audits:
 * Benaming van knoppen zijn duidelijk, dit wilt zeggen class namen.
