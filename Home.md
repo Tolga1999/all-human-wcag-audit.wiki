@@ -24,10 +24,10 @@ Hieronder verdere uitleg van een aantal audits:
 Er was volgens Lighthouse alleen 1 probleem gevonden:
 "Achtergrond- en voorgrondkleuren hebben geen voldoende contrastverhouding."
 
+je zou dit probleem kunnen oplossen door een fellere kleur te gebruiken voor de font, ipv `color: rgb(136, 136, 136);` kan je `color: rgb(230, 30, 20);` gebruiken (rood).
+
 <img src="https://user-images.githubusercontent.com/112855878/197510932-642499d0-3c42-40b4-8b07-b43c79d5d39f.png" width="60%">
 <img src="https://user-images.githubusercontent.com/112855878/197505160-1cf4d441-bd85-47f6-adb5-dd82fdbfe30a.png" width="60%">
-
-je zou dit probleem kunnen oplossen door een fellere kleur te gebruiken voor de font, ipv `color: rgb(136, 136, 136);` kan je `color: rgb(230, 30, 20);` gebruiken (rood).
 
 ## 2. Handmatige test
 ### 2.1 Checks die je zelf zou kunnen doen
