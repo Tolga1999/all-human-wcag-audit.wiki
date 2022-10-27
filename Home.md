@@ -31,7 +31,14 @@ je zou dit probleem kunnen oplossen door een fellere kleur te gebruiken voor de 
 
 ## 2. Handmatige test
 ### 2.1 Checks die je zelf zou kunnen doen
-![image](https://user-images.githubusercontent.com/112855878/197985782-020b06d8-f150-4910-9fbe-85ae7388c17d.png)
+Uit de "handmatige tests" heb ik een aantal zelf uitgevoerd zoals:
+
+* "The page has a logical order"
+* "Interactive controls and keyboard focusable"
+* "User focus is not accidentally trapped in a region"
+* "The page has a logical order"
+
+<img src="https://user-images.githubusercontent.com/112855878/197985782-020b06d8-f150-4910-9fbe-85ae7388c17d.png" width="100%">
 
 ### 2.2 Keyboard test
 Voor alle links en buttons heeft nos.nl een focus indicator `outline: kleur solid px`
