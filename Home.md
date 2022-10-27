@@ -1,16 +1,16 @@
 # WCAG-Audit
 
-## Lighthouse audit
+## 1. Lighthouse audit
 De toegankelijkheids test is gedaan op de Nederlandse website [nos.nl](https://nos.nl/).
 
-### Score
+### 1.1 Score
 <img src="https://user-images.githubusercontent.com/112855878/197507174-d687f1b8-91ac-4382-b5be-d43be1d8ee67.png" width="50%">
 
-### Lighthouse rapport
+### 1.2 Lighthouse rapport
 Volgens Lighthouse is [nos.nl](https://nos.nl/) geslaagd voor de volgende audits:
 
-<img src="https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png" width="80%">
-<img src="https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png" width="80%">
+<img src="https://user-images.githubusercontent.com/112855878/197511193-8b25607d-687b-459a-8e98-1a6001ab9151.png" width="60%">
+<img src="https://user-images.githubusercontent.com/112855878/197511251-2f1daacf-04cc-4bad-ae3e-ea35c420f563.png" width="60%">
 
 Hieronder verdere uitleg van een aantal audits:
 * Benaming van knoppen zijn duidelijk, dit wilt zeggen class namen.
@@ -18,18 +18,19 @@ Hieronder verdere uitleg van een aantal audits:
 * Pagina heeft een `<titel>` element, dit is semantisch gecodeerd (goed voor screenreaders).
 * Links hebben toegankelijke namen, namen zijn leesbaar voor screenreaders en links kunnen programmatische focus krijgen.
 
-### Problemen
+### 1.3 Problemen
 "Achtergrond- en voorgrondkleuren hebben geen voldoende contrastverhouding."
 
 <img src="https://user-images.githubusercontent.com/112855878/197510932-642499d0-3c42-40b4-8b07-b43c79d5d39f.png" width="80%">
 <img src="https://user-images.githubusercontent.com/112855878/197505160-1cf4d441-bd85-47f6-adb5-dd82fdbfe30a.png" width="80%">
 
 je zou dit probleem kunnen oplossen door een fellere kleur te gebruiken voor de font, ipv `color: rgb(136, 136, 136);` kan je `color: rgb(230, 30, 20);` gebruiken (rood).
-## Handmatige test
-### Handmatige tests
+
+## 2. Handmatige test
+### 2.1 Checks die je zelf zou kunnen doen
 ![image](https://user-images.githubusercontent.com/112855878/197985782-020b06d8-f150-4910-9fbe-85ae7388c17d.png)
 
-### Keyboard test
+### 2.2 Keyboard test
 Voor alle links en buttons heeft nos.nl een focus indicator `outline: kleur solid px`
 
 <img src="https://user-images.githubusercontent.com/112855878/197988947-1909fe62-bba0-4440-a080-716da53d210e.png" width="100%">
@@ -49,11 +50,11 @@ _Je kan klikken door de carrousel heen maar niet specifiek een filmpje selectere
 
 <img src="https://user-images.githubusercontent.com/112855878/197990758-d0c9ea23-172b-48d1-99b6-77fdbd00ab2e.png" width="75%">
 
-### Screenreader en interactive elements test
+### 2.3 Screenreader en interactive elements test
 Nos.nl heeft custom controls en elementen interactief gemaakt voor screen readers (zoals buttons en links), verder kan je op een juiste manier door de pagina navigeren.
 
 Problemen:
 Images hebben geen alt tekst (dit kan komen omdat de foto's misschien als presentatie worden getoond), items zoals tijd van videos worden niet op een juiste manier gesproken en voor mijn gevoel duurt het lang voordat je door de hele pagina kan navigeren.
 
-### Headings and landmarks test
+### 2.4 Headings and landmarks test
 Nos.nl heeft op een juiste manier gebruik gemaakt van H1-H6, je hoort de screenreaders niet zeggen op welke heading je zit (wat ikzelf wel handig vindt).
