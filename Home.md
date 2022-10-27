@@ -5,7 +5,8 @@ De toegankelijkheids test is gedaan op de Nederlandse website [nos.nl](https://n
 
 ### 1.1 Score
 Nos.nl heeft een score van 98% gekregen wat heel goed is, er was alleen 1 probleem dat ging over contrast en er moeten nog een aantal handmatige tests gedaan worden.
-<img src="https://user-images.githubusercontent.com/112855878/197507174-d687f1b8-91ac-4382-b5be-d43be1d8ee67.png" width="50%">
+
+<img src="https://user-images.githubusercontent.com/112855878/197507174-d687f1b8-91ac-4382-b5be-d43be1d8ee67.png" width="40%">
 
 ### 1.2 Lighthouse rapport
 Volgens Lighthouse is [nos.nl](https://nos.nl/) geslaagd voor de volgende audits:
