@@ -41,12 +41,11 @@ Uit de "handmatige tests" heb ik een aantal zelf uitgevoerd zoals:
 <img src="https://user-images.githubusercontent.com/112855878/197985782-020b06d8-f150-4910-9fbe-85ae7388c17d.png" width="100%">
 
 ### 2.2 Keyboard test
-Voor alle links en buttons heeft nos.nl een focus indicator `outline: kleur solid px`
+Voor alle links en buttons heeft nos.nl een focus indicator `outline: kleur solid px`.
 
-<img src="https://user-images.githubusercontent.com/112855878/197988947-1909fe62-bba0-4440-a080-716da53d210e.png" width="100%">
+<img src="https://user-images.githubusercontent.com/112855878/197988947-1909fe62-bba0-4440-a080-716da53d210e.png" width="50%">
 
-
-Nos.nl heeft heel leuk extra buttons om bijvoorbeeld direct te gaan naar het menu, inhoud of om carrousels te skippen.
+_Nos.nl heeft heel leuk extra buttons om bijvoorbeeld direct te gaan naar het menu, inhoud of om carrousels te skippen._
 
 <img src="https://user-images.githubusercontent.com/112855878/197991913-75c2e53a-b7ae-4608-a845-69a27035f618.png" width="50%">
 <img src="https://user-images.githubusercontent.com/112855878/197991944-081f522d-b56d-4760-be48-b0e4a01df296.png" width="50%">
