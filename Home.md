@@ -65,7 +65,7 @@ _Je kan klikken door de carrousel heen maar niet specifiek een filmpje selectere
 Nos.nl heeft custom controls en elementen interactief gemaakt voor screen readers (zoals buttons en links), verder kan je op een juiste manier door de pagina navigeren.
 
 Problemen:
-Images hebben geen alt tekst (dit kan komen omdat de foto's misschien als presentatie worden getoond), items zoals tijd van videos worden niet op een juiste manier gesproken en voor mijn gevoel duurt het lang voordat je door de hele pagina kan navigeren.
+Images hebben geen alt tekst (dit kan komen omdat de foto's misschien als presentatie worden getoond maar dan zou je op zijn minst een lege alt moeten toevoegen `alt=""`), items zoals tijd van videos worden niet op een juiste manier gesproken en voor mijn gevoel duurt het lang voordat je door de hele pagina kan navigeren.
 
 ### 2.4 Headings and landmarks test
 Nos.nl heeft op een juiste manier gebruik gemaakt van H1-H6, je hoort de screenreaders niet zeggen op welke heading je zit (wat ikzelf wel handig vindt). Tot slot maakt nos.nl goed gebruik van `<header>`, `<main>`, `<footer>`, `<section>` en zelfs `<figure>` (foto met tekst). Nos.nl maakt goed gebruik van semantisch HTML.
